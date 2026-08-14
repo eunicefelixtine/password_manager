@@ -1,8 +1,8 @@
-# 🔐 password-manager
+# 🔐 password_manage
 
 Un gestionnaire de mots de passe léger, sécurisé et **interactif** en ligne de commande (CLI), développé en **Rust**.
 
-`password-manager` est un coffre-fort chiffré : une seule commande lance une session interactive dans laquelle vous tapez directement vos commandes de gestion des secrets. Les mots de passe récupérés sont automatiquement copiés dans le presse-papier puis effacés après 15 secondes pour éviter tout risque de fuite.
+`password_manage` est un coffre-fort chiffré : une seule commande lance une session interactive dans laquelle vous tapez directement vos commandes de gestion des secrets. Les mots de passe récupérés sont automatiquement copiés dans le presse-papier puis effacés après 15 secondes pour éviter tout risque de fuite.
 
 ---
 
@@ -41,6 +41,11 @@ Toutes vos données sont chiffrées localement dans un fichier binaire `vault.db
 
 ## 📦 Installation & Compilation
 
+### Depuis crates.io
+```bash
+cargo install password_manage
+```
+
 ### Depuis les sources
 ```bash
 git clone https://github.com/eunicefelixtine/password_manager.git
@@ -48,7 +53,7 @@ cd password_manager
 cargo build --release
 ```
 
-Le binaire est généré dans `target/release/password-manager`.
+Le binaire est généré dans `target/release/password_manage`.
 
 ---
 
@@ -59,7 +64,7 @@ Le binaire est généré dans `target/release/password-manager`.
 ```bash
 cargo run
 # ou avec le binaire compilé :
-./target/release/password-manager
+./target/release/password_manage
 ```
 
 Au démarrage, le programme affiche la liste complète des commandes, puis :

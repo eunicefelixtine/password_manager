@@ -1,10 +1,13 @@
 [package]
-name = "password-manager"
+name = "password_manage"
 version = "0.1.0"
 edition = "2021"
 authors = ["Eunice NZEUTEM"]
 description = "Coffre-fort de mots de passe chiffre en ligne de commande (AES-256-GCM & Argon2id)."
 license = "MIT"
+repository = "https://github.com/eunicefelixtine/password_manager.git"
+keywords = ["password", "security", "encryption", "cli", "password-manager"]
+categories = ["command-line-utilities", "cryptography", "authentication"]
 
 [dependencies]
 # Cryptographie & Hachage

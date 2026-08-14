@@ -580,7 +580,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "password-manager"
+name = "password_manage"
 version = "0.1.0"
 dependencies = [
  "aes-gcm",
